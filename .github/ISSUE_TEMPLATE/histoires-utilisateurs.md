@@ -7,14 +7,14 @@ assignees: ''
 
 ---
 
-**As a** [role]  
- **I need** [function]  
- **So that** [benefit]  
+**En tant que** [role]  
+ **Je veux** [function]  
+ **Afin de** [benefit]  
    
- ### Details and Assumptions
+ ### Details et hypothèses
  * [document what you know]
    
- ### Acceptance Criteria  
+ ### Critère d'acceptation  
    
  ```gherkin
  Given [some context]
